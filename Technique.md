@@ -1,12 +1,12 @@
 ## Etat d’avancement
 ### Schéma Logique
 
-/Users/gauthierbohyn/Desktop/Diagram_Logical.png
 
+![](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Diagram_Logical.png?raw=true)
 
 ### Schéma Physique
 
-/Users/gauthierbohyn/Desktop/Schéma physique.png
+
 
 ### Serveur Web
 
