@@ -2,76 +2,24 @@ Service Web utilisé: Apache2
 
 ---------Fichier html----------
 
-  -> B2B (/var/www/b2b/index.html)
-<html>
-  <head>
-    <title>Test B2b</title>
-  </head>
-  <body>
-   <h1>Bonjour B2b</h1>
-  </body>
-</html>
+  -> [B2B](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Apache/www/b2b/index.html) (/var/www/b2b/index.html)
 
-  -> Intranet(/var/www/intranet/index.html)
-<html>
-  <head>
-    <title>Test Intranet</title>
-  </head>
-  <body>
-   <h1>Bonjour Intranet</h1>
-  </body>
-</html>
+  -> [Intranet](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Apache/www/intranet/index.html) (/var/www/intranet/index.html)
 
-  -> Vitrine (/var/www/vitrine/index.html)
-<html>
-  <head>
-    <title>Test Vitrine</title>
-  </head>
-  <body>
-   <h1>Bonjour Vitrine</h1>
-  </body>
-</html>
+  -> [Vitrine](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Apache/www/vitrine/index.html) (/var/www/vitrine/index.html)
+
 --------------------------------  
 -----------Config---------------
 
--> B2B (/etc/apache2/sites-available/b2b.wt2.ephec-ti.be.conf)
-  <VirtualHost *:80>
-      ServerName b2b.wt2.ephec-ti.be
-      DocumentRoot /var/www/b2b
-      <Directory /var/www/b2b/>
-              Options Indexes FollowSymLinks MultiViews
-              AllowOverride None
-              Order allow,deny
-              allow from all
-      </Directory>
-  </VirtualHost>
+  -> [B2B](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Apache/config/b2b.wt2.ephec-ti.be.conf) (/etc/apache2/sites-available/b2b.wt2.ephec-ti.be.conf)
   
-    -> Intranet (/etc/apache2/sites-available/intranet.wt2.ephec-ti.be.conf)
-  <VirtualHost *:80>
-      ServerName intranet.wt2.ephec-ti.be
-      DocumentRoot /var/www/intranet
-      <Directory /var/www/intranet/>
-              Options Indexes FollowSymLinks MultiViews
-              AllowOverride None
-              Order allow,deny
-              allow from all
-      </Directory>
-  </VirtualHost>
+  -> [Intranet](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Apache/config/intranet.wt2.ephec-ti.be.conf) (/etc/apache2/sites-available/intranet.wt2.ephec-ti.be.conf)
   
-    -> Vitrine (/etc/apache2/sites-available/wt2.ephec-ti.be.conf)
-  <VirtualHost *:80>
-      ServerName www.wt2.ephec-ti.be
-      DocumentRoot /var/www/vitrine
-      <Directory /var/www/vitrine/>
-              Options Indexes FollowSymLinks MultiViews
-              AllowOverride None
-              Order allow,deny
-              allow from all
-      </Directory>
-  </VirtualHost>
+  -> [Vitrine](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Apache/config/www.wt2.ephec-ti.be.conf) (/etc/apache2/sites-available/wt2.ephec-ti.be.conf)
+  
   ----------------------------
   Rendre accessible:
-  a2ensites b2b.wt2.ephec-ti.be
-  a2ensites intranet.wt2.ephec-ti.be
-  a2ensites www.wt2.ephec-ti.be
-service apache2 restart
+ - a2ensites b2b.wt2.ephec-ti.be
+ - a2ensites intranet.wt2.ephec-ti.be
+ - a2ensites www.wt2.ephec-ti.be
+- service apache2 restart
