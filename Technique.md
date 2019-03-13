@@ -11,9 +11,9 @@
 ### Serveur Web
 
 Les 3 sites de l’entreprise ainsi que la configuration des services web ont été mis en place sur un VPS.
-* intranet.wt2.ephec-ti.be
-* b2b.wt2.ephec-ti.be
-* www.wt2.ephec-ti.be
+`* intranet.wt2.ephec-ti.be`
+`* b2b.wt2.ephec-ti.be`
+`* www.wt2.ephec-ti.be`
 
 MySQL a été installé ce même VPS
 
