@@ -1,4 +1,4 @@
-# Sécurisation des VPS (PuTTY & PuTTYgen)
+(PuTTY & PuTTYgen)
 
 1.	Lancez PuTTYgen, sélectionnez RSA, cliquer sur Generate puis déplacez votre souris dans le cadre aléatoirement pour générer la clef
 2.	Une fois la clef générée, entrez un PassPhrase pour plus de sécurité
