@@ -20,6 +20,6 @@ Service Web utilisé: Apache2
   ----------------------------
   Rendre accessible:
  - a2ensites `b2b.wt2.ephec-ti.be`
- - a2ensites intranet.wt2.ephec-ti.be
- - a2ensites www.wt2.ephec-ti.be
+ - a2ensites `intranet.wt2.ephec-ti.be`
+ - a2ensites `www.wt2.ephec-ti.be`
 - service apache2 restart
