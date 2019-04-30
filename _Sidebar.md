@@ -3,25 +3,25 @@
 * [Cahier des charges](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Cahier_charges)
 ***
 
-## 1. Détails Missions 
+## 2. Détails Missions 
 * [WEB & DNS](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/DNS_WEB_edit)
 * [MAIL](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Mail_edit)
 * [VoIP](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/VoIp_edit)
 
 ***
 
-## 1. Mission 1
+## 3. Mission 1
 * [Service Web Configuration](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Service-Web-Configuration)
 * [Service Web Installation](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Service-Web---Installation)
 * [Difficultés ](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Difficultés_M1)
 
 ***
 
-## 1. Mission 2
+## 4. Mission 2
 * [Difficultés ](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Difficultés_M2)
 ***
 
-## 1. Mission 3
+## 5. Mission 3
 * Difficultés
 
 ***
