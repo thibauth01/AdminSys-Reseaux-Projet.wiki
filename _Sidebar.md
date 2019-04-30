@@ -3,7 +3,9 @@
 ***
 
 1. Détails Missions 
- WEB & DNS
+* WEB & DNS
+* MAIL
+* VoIp
 
 ***
 
