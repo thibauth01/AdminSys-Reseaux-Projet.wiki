@@ -12,7 +12,7 @@ Service web utilisé : **Apache2**
 
 3. Créer un conteneur docker
 
-   `docker run --name webContainer -p 8080:80 -d he201573/web`
+   `sudo docker run -p 8080:80 -d he201573/web`
 
 4. Vérifiez que vous avez bien créer le conteneur docker
 
@@ -20,4 +20,4 @@ Service web utilisé : **Apache2**
 
 5. Lancer le conteneur
 
-   `docker start webContainer`
+   `docker start web`
