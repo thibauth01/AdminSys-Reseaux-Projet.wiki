@@ -1,6 +1,7 @@
 ## 1. Accueil
 * [Sécurisation des VPS](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Sécurisation-des-VPS)
 * [Cahier des charges](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Cahier_charges)
+* [Cahier techniques](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Technique)
 ***
 
 ## 2. Détails Missions 
