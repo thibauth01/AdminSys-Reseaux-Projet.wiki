@@ -3,9 +3,9 @@
 ***
 
 1. Détails Missions 
-* WEB & DNS
-* MAIL
-* VoIp
+* [WEB & DNS](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/DNS_WEB_edit)
+* [MAIL](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Mail_edit)
+* [VoIP](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/VoIp_edit)
 
 ***
 
