@@ -4,7 +4,7 @@ Service web utilisé : **Apache2**
 
 1. Obtenir l'image sur DockerHub
 
-   `docker push he201573/web:latest`
+   `docker pull he201573/web:latest`
 
 2. Créer un conteneur docker
 
