@@ -13,7 +13,7 @@ Le serveur responsable du site B2B doit pouvoir contacter le service de base de 
 qui permettra de gérer les commandes en ligne.
 - Un site intranet : intranet.wt2.ephec-ti.be qui doit être accessible depuis un poste employé
 et non depuis l’internet. Nous pouvons éventuellement faire une connexion à distance avec un login et un mot de passe, pour permettre aux employés en voyage à l’étranger de pourvoir également se connexion sur les serveur intranet.
--
+
 Nous devons aussi mettre en place une infrastructure mail fournissant :
 - Une adresse mail à chaque employé (client mail classique)
 - Une adresse pour la secrétaire : contact@wt2.ephec-ti.be
