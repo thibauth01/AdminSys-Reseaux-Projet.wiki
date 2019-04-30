@@ -1,6 +1,6 @@
 1. Accueil
 1. Détails Missions 
-1.1. WEB & DNS
+* WEB & DNS
 
 1. Mission 1
 1. Mission 2
