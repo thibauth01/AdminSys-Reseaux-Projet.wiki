@@ -1,7 +1,9 @@
-1. Accueil
-1. Détails Missions 
-* WEB & DNS
+* Accueil
+* Détails Missions 
+1. WEB & DNS
+1. MAIL
+1. VoIp
 
-1. Mission 1
-1. Mission 2
-1. Mission 3
+* Mission 1
+* Mission 2
+* Mission 3
