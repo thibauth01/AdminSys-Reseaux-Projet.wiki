@@ -6,9 +6,9 @@
 ***
 
 ## 2. Détails Missions 
-* [WEB & DNS](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/DNS_WEB_edit)
-* [MAIL](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Mail_edit)
-* [VoIP](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/VoIp_edit)
+* [WEB & DNS](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---DNS_WEB_edit)
+* [MAIL](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2---Mail_edit)
+* [VoIP](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M3---VoIp_edit)
 
 ***
 
@@ -21,8 +21,8 @@
 ***
 
 ## 4. Mission 2
-* [Sécurité](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Sécurité-Mail)
-* [Difficultés ](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Difficultés_M2)
+* [Sécurité](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2---Sécurité-Mail)
+* [Difficultés ](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2---Difficultés)
 ***
 
 ## 5. Mission 3
