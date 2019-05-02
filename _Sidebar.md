@@ -1,7 +1,7 @@
 ## 1. [Accueil](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki)
-* [Sécurisation des VPS](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Sécurisation-des-VPS)
-* [Cahier des charges](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Cahier_charges)
-* [Cahier techniques](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Technique)
+* [Sécurisation des VPS](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Intro---Sécurisation-des-VPS)
+* [Cahier des charges](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Intro---Cahier_charges)
+* [Cahier techniques](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Intro---Technique)
 * [Schémas](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki)
 ***
 
