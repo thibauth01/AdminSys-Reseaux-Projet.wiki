@@ -9,13 +9,13 @@
 * [WEB & DNS & SQL](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---DNS_WEB_edit)
 * [MAIL](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2---Mail_edit)
 * [VoIP](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M3---VoIp_edit)
+* [Maintenance](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Maintenance)
 
 ***
 
 ## 3. Mission 1
 * [Installation](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Service-Web---Installation)
 * [Configuration](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Service-Web-Configuration)
-* [Maintenance](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1-Service-Web-maintenance)
 * [Fonctionnement](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1-Service-Web-fonctionnement)
 * [Troubleshooting](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1-Service-web-troubleshooting)
 * [Sécurité](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Sécurité-Web---DNS)
@@ -26,7 +26,6 @@
 ## 4. Mission 2
 * [Installation](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2-Mail-Installation)
 * [Configuration](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2-Mail-Configuration)
-* [Maintenance](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2-Mail-maintenance)
 * [Fonctionnement](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2-Mail-fonctionnement)
 * [Troubleshooting](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2-Mail-troubleshooting)
 * [Sécurité](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2---Sécurité-Mail)
@@ -36,7 +35,6 @@
 ## 5. Mission 3
 * [Installation](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M3-voip-Installation)
 * [Configuration](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M3-voip-Configuration)
-* [Maintenance](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M3-voip-maintenance)
 * [Fonctionnement](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M3-voip-fonctionnement)
 * [Troubleshooting](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M3-voip-troubleshooting)
 * [Sécurité](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M3-voip-Sécurité)
