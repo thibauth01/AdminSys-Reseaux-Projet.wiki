@@ -1,9 +1,11 @@
 Nous allons tout d’abord créer 2 adresses mails pour l’entreprise
 
 -	contact@woodytoys.be	
+
 o	Qui sera gérée par le secrétariat
 
 -	b2b@woodytoys.be
+
 o	Qui sera gérée par les commerciaux
 
 Ensuite, nous créerons une adresse mail pour chaque employé 
