@@ -13,8 +13,8 @@
 ***
 
 ## 3. Mission 1
-* [Service Web Configuration](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Service-Web-Configuration)
-* [Service Web Installation](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Service-Web---Installation)
+* [Installation](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Service-Web---Installation)
+* [Configuration](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Service-Web-Configuration)
 * [Sécurité](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Sécurité-Web---DNS)
 * [Difficultés ](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Difficultés)
 
