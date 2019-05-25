@@ -1,3 +1,10 @@
+Service web utilisé : **APACHE2**
+
+## Fichiers de configs
+-> [B2B](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Apache/www/b2b/index.html) (/var/www/b2b/index.html)
+
+***
+
 Service Web utilisé: Apache2
 
 ---------Fichier html----------
