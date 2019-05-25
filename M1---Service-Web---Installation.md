@@ -1,6 +1,5 @@
 Service web utilisé : **APACHE2**
 
-***
 
 1. Obtenir l'image sur DockerHub
 
@@ -17,11 +16,10 @@ Service web utilisé : **APACHE2**
 
 ***
 
-***
+
 
 Service dns utilisé : **BIND**
 
-***
 
 1. Obtenir l'image sur DockerHub
 
