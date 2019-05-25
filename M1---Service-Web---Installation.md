@@ -14,6 +14,11 @@ Service web utilisé : **APACHE2**
 
    `docker-compose up -d web`
 
+
+***
+
+***
+
 Service dns utilisé : **BIND**
 
 ***
@@ -29,3 +34,5 @@ Service dns utilisé : **BIND**
 3. Lancer le Docker-compose
 
    `docker-compose up -d dns`
+
+***
