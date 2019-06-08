@@ -13,4 +13,3 @@ Pour finir, Nous devions plus que créer les adresse mail pour les employés et 
 ### Services Proposés: PostFix & Dovecot 
 ### Programme utilisé : PostFix
 Postfix est un serveur de messagerie électronique et un logiciel libre développé par Wietse Venema et plusieurs contributeurs. Il se charge de la livraison de courriers électroniques (courriels) et a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail.
-# Fonctionnement Vue Technique
