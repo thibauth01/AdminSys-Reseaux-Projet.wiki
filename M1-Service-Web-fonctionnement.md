@@ -13,12 +13,12 @@ Le site b2b a été créé à l’aide de php pour rendre un dynamisme au site e
 
 L’installation de PHP sur le serveur n’a pas posé de réels problèmes, hormis l’implémentation dans le Dockerfile. 
 
-Serveur DNS
+## Serveur DNS
 Bind9 a été installé avec docker sous un autre VPS et configuré avec comme Name Server : ns.wt2.ephec-ti.be. 
 Le serveur DNS fonctionne pour les requêtes internes et externes grâce à des views.
 Seul le réseau interne a accès à intranet.wt2.ephec-ti.be
 
-Serveur Base de données
+## Serveur Base de données
 Une base de donnée a été créée pour le site intranet.wt2.ephec-ti.be.
 L’installation de mysql ne nous a posé aucun soucis lors de l’installation dans un container. Néanmoins.
 
