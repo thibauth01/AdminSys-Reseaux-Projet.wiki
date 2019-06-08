@@ -6,13 +6,13 @@ Nous ne l’avons pas encore installé mais cela est prévu prochainement.
 
 Nous allons utiliser Fail2Ban pour sécuriser les serveurs.
 
-## Risques
+### Risques
 Voici plusieurs risques d’attaque liés au DNS :
 
 * Interception de paquets : l’auteur modifie alors le paquet pour par exemple falsifié la réponse.
 * Corruption des données du serveur : pour faire du cache-poisoning ou la mise en avant d’un service commercial.
 * Déni de services : généralement dû a une surcharge de serveur.
-## Solutions
+### Solutions
 La meilleur solution pour la sécurisation d’un DNS reste à l’heure actuelle DNSSec.
 
 
