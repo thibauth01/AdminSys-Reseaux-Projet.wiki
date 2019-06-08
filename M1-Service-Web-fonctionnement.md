@@ -3,9 +3,9 @@ Nous avons d’abord testé toutes les configurations dans un container Docker e
 
 Les 3 sites de l’entreprise ainsi que la configuration des services web ont été mis en place sur un VPS.
 
--      [Woodtoys](http://www.wt2.ephec-ti.be)
--      [b2b](http://b2b.wt2.ephec-ti.be) 
--      [Intranet](http://intranet.wt2.ephec-ti.be)
+[Woodtoys](http://www.wt2.ephec-ti.be)
+[b2b](http://b2b.wt2.ephec-ti.be) 
+[Intranet](http://intranet.wt2.ephec-ti.be)
 
 Le site b2b a été créé à l’aide de php pour rendre un dynamisme au site et pouvoir manipuler la base de données.
 
