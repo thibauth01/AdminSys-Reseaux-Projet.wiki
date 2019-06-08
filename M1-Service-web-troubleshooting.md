@@ -26,6 +26,6 @@ DNSSec est un protocole de sécurité qui permet la signature cryptographie des 
 
 `dig intranet.wt2.ephec-ti.be		`
 
-`nmap` (Vérifier que les ports 80 et 443 sont up
+`nmap` (Vérifier que les ports 80 et 443 sont up)
 
 
