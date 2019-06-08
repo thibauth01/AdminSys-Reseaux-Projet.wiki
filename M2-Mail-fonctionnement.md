@@ -4,7 +4,7 @@ Ensuite, chaque employé aura accès à son adresse mail « prénom.nom@wt2.ephe
  
 Comme demandé, nous ferons en sorte qu’un employé étant parti en voyage d’affaire aura accès à l’intranet via un compte avec un login et un mot de passe.
 
-Voici les adresses mails déjà créée, vous pouvez bien évidemment en rajouter par la suite! En incluant les noms des employés “nom.service@woodytoys.be
+Voici les adresses mails déjà créée, vous pouvez bien évidemment en rajouter par la suite! En incluant les noms des employés “nom.service@woodytoys.be“.
 
 *  admin@wt2.ephec-ti.be
    *  L’administrateur du service
