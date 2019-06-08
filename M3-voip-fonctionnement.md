@@ -15,11 +15,8 @@ Si quelqu’un désire contacter le directeur, il sera automatiquement d’abord
 Et pour finir, tous les employés auront droit à une boîte vocale.
 
 
-
-
-
-
-
+### Programme utilisé : Astérisk
+Asterisk est un autocommutateur téléphonique privé libre et  pour systèmes GNU/Linux. Il permet, entre autres, la messagerie vocale, les files d'attente, les agents d'appels, les musiques d'attente et les mises en garde d'appels, la distribution des appels.
 
 ### Fichier users.conf
 Voici un exemple de la configuration de deux utilisateurs dans le fichier users.conf.
