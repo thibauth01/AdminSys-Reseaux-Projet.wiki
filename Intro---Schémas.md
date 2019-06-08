@@ -1,8 +1,8 @@
-### Schéma Logique
+### Schéma réseau de l’infrastructure
 
 
-![](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Rapport%20Admin/final/Diagram_Logical.png?raw=true)
+![](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Rapport%20Admin/Final/Diagram_Logical.png)
 
-### Schéma Physique
+### Schéma réseau du prototype
 
-![](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Rapport%20Admin/Mission%202/Schéma%20Physique.png?raw=true)
+![](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Rapport%20Admin/Final/Schéma_Physique.png)
