@@ -1,7 +1,7 @@
 ### Schéma Logique
 
 
-![](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Rapport%20Admin/Mission%202/Diagram_Logical.png?raw=true)
+![](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Rapport%20Admin/final/Diagram_Logical.png?raw=true)
 
 ### Schéma Physique
 
