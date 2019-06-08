@@ -1,7 +1,7 @@
 Nous allons tout d’abord créer 2 adresses mails pour l’entreprise
 
 *  admin@woodytoys.be
-*  L’administrateur du service
+   *  L’administrateur du service
 *  contact@woodytoys.be
 *  Le secrétariat 
 *  b2b@woodytoys.be
