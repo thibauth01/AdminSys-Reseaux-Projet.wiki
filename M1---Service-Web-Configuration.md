@@ -12,9 +12,8 @@
 
 ## Fichiers html
 
--> [B2B](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Apache/www/b2b/index.html) 
+-> [B2B](https://github.com/thibauth01/AdminSys-Reseaux-Projet/tree/master/Apache/www/b2b) 
 
 -> [Intranet](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Apache/www/intranet/index.html) 
 
 -> [Vitrine](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Apache/www/vitrine/index.html) 
-
