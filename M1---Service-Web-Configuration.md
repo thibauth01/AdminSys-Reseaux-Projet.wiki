@@ -14,6 +14,6 @@
 
 -> [B2B](https://github.com/thibauth01/AdminSys-Reseaux-Projet/tree/master/Apache/www/b2b) 
 
--> [Intranet](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Apache/www/intranet/index.html) 
+-> [Intranet](https://github.com/thibauth01/AdminSys-Reseaux-Projet/tree/master/Apache/www/intranet) 
 
--> [Vitrine](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Apache/www/vitrine/index.html) 
+-> [Vitrine](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Apache/www/vitrine) 
