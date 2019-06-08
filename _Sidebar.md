@@ -18,8 +18,6 @@
 * [Configuration](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Service-Web-Configuration)
 * [Fonctionnement](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1-Service-Web-fonctionnement)
 * [Troubleshooting](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1-Service-web-troubleshooting)
-* [Sécurité](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Sécurité-Web---DNS)
-* [Difficultés ](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Difficultés)
 
 ***
 
@@ -28,8 +26,6 @@
 * [Configuration](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2-Mail-Configuration)
 * [Fonctionnement](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2-Mail-fonctionnement)
 * [Troubleshooting](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2-Mail-troubleshooting)
-* [Sécurité](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2---Sécurité-Mail)
-* [Difficultés ](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2---Difficultés)
 ***
 
 ## 5. Mission 3
