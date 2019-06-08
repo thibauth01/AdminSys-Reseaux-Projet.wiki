@@ -13,3 +13,7 @@ Concernant la sécurité des VoIp’s, les  mots de passe qui doivent être comp
 
 * Le piratage
    Ce type d’attaque consiste à s’introduire frauduleusement dans un réseau VoIP et d’effectuer une multitude d’appels non autorisés vers des numéros interurbains ou internationaux. 
+
+***
+## Commandes
+### Problèmes Téléphonique
