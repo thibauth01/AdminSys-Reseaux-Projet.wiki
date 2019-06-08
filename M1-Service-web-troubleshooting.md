@@ -31,7 +31,7 @@ DNSSec est un protocole de sécurité qui permet la signature cryptographie des 
 `nmap ` 
 
 Vérifier que les ports 
-   80 et 443 sont up pour le web)
-   53
+   * 80 et 443 sont up pour le WEB
+   * 53 est up pour le DNS
 
 
