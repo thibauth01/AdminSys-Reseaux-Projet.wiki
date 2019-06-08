@@ -1,3 +1,4 @@
+## Serveur Mail
 Nous allons tout d’abord créer 6 adresses mails pour l’entreprise.
 
 Ensuite, nous créerons une adresse mail pour chaque employé.
