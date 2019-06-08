@@ -1,3 +1,4 @@
+# Fonctionnement logique
 Nous allons tout d’abord créer 2 adresses mails pour l’entreprise
 
 *  admin@wt2.ephec-ti.be
@@ -25,3 +26,5 @@ Pour permettre l’envoie des emails, nous avons tout d’abord un protocole smt
 On a effectivement dû aussi rajouter une entrée MX dans le DNS pour pouvoir rendre accessible notre serveur mail de l’extérieur.
  
 Pour finir, Nous devions plus que créer les adresse mail pour les employés et pour qu’ils puissent lire leurs mails n’importe où. 
+
+# Fonctionnement Serveur
