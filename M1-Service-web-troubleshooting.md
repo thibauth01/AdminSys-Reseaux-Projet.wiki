@@ -30,8 +30,11 @@ DNSSec est un protocole de sécurité qui permet la signature cryptographie des 
 
 ### Problèmes DNS
 `ping + serveur up ?`
+
 `test DNS avec dig pour check au niveau du fichier de config `
+
 `nmap ! remarque que les ports 80 et 443 ne sont pas up `
+
 `en config listen local uniquement`
 
 
