@@ -1,3 +1,4 @@
+# Fonctionnement logique
 ## Serveur Web 
 Nous avons d’abord testé toutes les configurations dans un container Docker et, lorsqu’elles étaient correctes, nous nous sommes attelés à la création du Dockerfile.
 
@@ -24,6 +25,5 @@ Seul le réseau interne a accès à intranet.wt2.ephec-ti.be.
 Une base de donnée a été créée pour le site intranet.wt2.ephec-ti.be.
 
 L’installation de mysql ne nous a posé aucun soucis lors de l’installation dans un container. Néanmoins.
-
 
 
