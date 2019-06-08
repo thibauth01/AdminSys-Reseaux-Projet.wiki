@@ -23,3 +23,8 @@ Nous pouvons éventuellemet rajouter quelques solutions pour la sécurisation d�
 * PGP : logiciel de cryptographie permettant la confidentialité et l’intégrité des données.
 * Proxies Mail : utile en DMZ pour isoler les serveurs mails eux-mêmes de l’internet.
 * Proxy SMTP : Filtrage des spam et virus en inbound et filtrage des spam sortant en outbound.
+
+***
+## Commandes
+### Problèmes Mails
+`dig mx`
