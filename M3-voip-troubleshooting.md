@@ -1,5 +1,4 @@
-## 
-VoIP
+## VoIP
 Concernant la sécurité des VoIp’s, les  mots de passe qui doivent être complexes !
 ### Risques
 * Les interruptions
