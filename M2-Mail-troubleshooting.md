@@ -15,3 +15,11 @@ Cela peut s’avérer également catastrophique d’un point de vue technique ca
 * SPF (Sender Policy Framework)
 * Sender ID
 * DKIM (Domain Keys Identified Mail)
+
+### Solutions
+Nous pouvons éventuellemet rajouter quelques solutions pour la sécurisation d’un serveur mail :
+* Filtre anti-spam
+* S/MIME : permet de signer et/ou de chiffrer des messages mail.
+* PGP : logiciel de cryptographie permettant la confidentialité et l’intégrité des données.
+* Proxies Mail : utile en DMZ pour isoler les serveurs mails eux-mêmes de l’internet.
+* Proxy SMTP : Filtrage des spam et virus en inbound et filtrage des spam sortant en outbound.
