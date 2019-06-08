@@ -7,7 +7,7 @@
 
 ![](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Rapport%20Admin/Final/Schéma_Physique.png)
 
-### Mail
+### MAIL
 ![](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Rapport%20Admin/Final/MAIL.png)
 
 ### VOIP
