@@ -19,7 +19,7 @@ La meilleur solution pour la sécurisation d’un DNS reste à l’heure actuell
 DNSSec est un protocole de sécurité qui permet la signature cryptographie des enregis- trements DNS.
 ## Commandes
 
-— dig b2b.wt2.ephec-ti.be		
-— dig www.wt2.ephec-ti.be		
-— dig intranet.wt2.ephec-ti.be		
-— nmap 	
+* dig b2b.wt2.ephec-ti.be		
+* dig www.wt2.ephec-ti.be		
+* dig intranet.wt2.ephec-ti.be		
+* nmap 	
