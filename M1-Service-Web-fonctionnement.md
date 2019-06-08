@@ -1,4 +1,4 @@
-# Fonctionnement logique
+
 ## Serveur Web 
 Nous avons d’abord testé toutes les configurations dans un container Docker et, lorsqu’elles étaient correctes, nous nous sommes attelés à la création du Dockerfile.
 
