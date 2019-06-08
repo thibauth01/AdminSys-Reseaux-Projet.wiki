@@ -20,9 +20,12 @@ DNSSec est un protocole de sécurité qui permet la signature cryptographie des 
 ***
 ## Commandes
 
-`* dig b2b.wt2.ephec-ti.be		`
-`* dig www.wt2.ephec-ti.be		`
-`* dig intranet.wt2.ephec-ti.be		`
+`dig b2b.wt2.ephec-ti.be		`
+
+`dig www.wt2.ephec-ti.be		`
+
+`dig intranet.wt2.ephec-ti.be		`
+
 `* nmap 	`
 
 
