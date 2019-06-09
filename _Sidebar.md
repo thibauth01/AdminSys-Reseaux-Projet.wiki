@@ -8,7 +8,6 @@
 * [WEB & DNS & SQL](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---DNS_WEB_edit)
 * [MAIL](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2---Mail_edit)
 * [VoIP](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M3---VoIp_edit)
-* [Maintenances](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Maintenances)
 
 ***
 
