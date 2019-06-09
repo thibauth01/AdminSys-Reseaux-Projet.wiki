@@ -6,7 +6,7 @@
 
 `username =` _nom_
 
-`secret=`_mot de passe_
+`secret=` _mot de passe_
 
 `mailbox =` _num_
 
