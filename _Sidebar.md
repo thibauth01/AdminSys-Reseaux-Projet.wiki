@@ -4,14 +4,7 @@
 * [Schémas](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Intro---Schémas)
 ***
 
-## 2. Détails Missions 
-* [WEB & DNS & SQL](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---DNS_WEB_edit)
-* [MAIL](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2---Mail_edit)
-* [VoIP](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M3---VoIp_edit)
-
-***
-
-## 3. Mission 1
+## 2. Mission 1
 * [Installation](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Service-Web---Installation)
 * [Configuration](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1---Service-Web-Configuration)
 * [Fonctionnement](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1-Service-Web-fonctionnement)
@@ -19,7 +12,7 @@
 * [Maintenance](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M1-maintenance)
 ***
 
-## 4. Mission 2
+## 3. Mission 2
 * [Installation](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2-Mail-Installation)
 * [Configuration](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2-Mail-Configuration)
 * [Fonctionnement](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2-Mail-fonctionnement)
@@ -27,7 +20,7 @@
 * [Maintenance](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M2-maintenance)
 ***
 
-## 5. Mission 3
+## 4. Mission 3
 * [Installation](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M3-voip-Installation)
 * [Configuration](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M3-voip-Configuration)
 * [Fonctionnement](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/M3-voip-fonctionnement)
