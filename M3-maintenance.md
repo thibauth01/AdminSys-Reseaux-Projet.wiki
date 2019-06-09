@@ -19,7 +19,7 @@ Sinon, vous pouvez trouver nos exemples d'option déjà réalisé pour votre ent
 
 [Options](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/voip/etc/extensions.conf)
 
-## Modifications des boîtes vocaux
+## Modifications des Voice mail
 Veuillez venir modifier les réglages ci-dessous:
 
 [Options](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/voip/etc/voicemail.conf)
