@@ -13,5 +13,5 @@ Voici nos rapports qui permettent de mieux comprendre notre projet:
 
 Et voici les Site Web de l'entreprise:
 * [WoodyToys Accueil](http://www.wt2.ephec-ti.be)
-* [WoodyToysCommercial](http://b2b.wt2.ephec-ti.be)
+* [WoodyToys Commercial](http://b2b.wt2.ephec-ti.be)
 * [WoodyToys Intranet](https://intranet.wt2.ephec-ti.be)_(Vous n'aurez pas accès)_
