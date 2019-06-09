@@ -2,15 +2,15 @@
 
 `[`_num_`](default_template)`
 
-`fullname = `_Nom + service_
+`fullname =` _Nom + service_
 
-`username = `_nom_
+`username =` _nom_
 
 `secret=`_mot de passe_
 
 `mailbox =` _num_
 
-`context=`_service_
+`context=` _service_
 
 
 
