@@ -2,9 +2,14 @@
 
 .....
 
+***
+
 ## Modification du Site Web
 Les fichiers de code HTML - PHP pour les sites se trouvent ci-dessous:
 
 * [WoodyToys](https://github.com/thibauth01/AdminSys-Reseaux-Projet/tree/master/Apache/www/vitrine)
 * [b2b](https://github.com/thibauth01/AdminSys-Reseaux-Projet/tree/master/Apache/www/b2b)
 * [Intranet](https://github.com/thibauth01/AdminSys-Reseaux-Projet/tree/master/Apache/www/intranet)
+
+
+***
