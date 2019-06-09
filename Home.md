@@ -11,7 +11,7 @@ Voici nos rapports qui permettent de mieux comprendre notre projet:
 * [Sécurisation des VPS](https://github.com/thibauth01/AdminSys-Reseaux-Projet/tree/master/Rapport%20Admin/Final/Rapport%20Sécurité.pdf)
 
 
-Et voici les Site Web de l'entreprise
-[WoodyToys Accueil](http://www.wt2.ephec-ti.be)
-[WoodyToysCommercial](http://b2b.wt2.ephec-ti.be)
-[WoodyToys Intranet](https://intranet.wt2.ephec-ti.be)_(Vous n'aurez pas accès)_
+Et voici les Site Web de l'entreprise:
+* [WoodyToys Accueil](http://www.wt2.ephec-ti.be)
+* [WoodyToysCommercial](http://b2b.wt2.ephec-ti.be)
+* [WoodyToys Intranet](https://intranet.wt2.ephec-ti.be)_(Vous n'aurez pas accès)_
