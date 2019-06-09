@@ -5,8 +5,8 @@
 
 Voici nos rapports qui permettent de mieux comprendre notre projet:
 
-[Rapport Client](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/Rapport%20Admin/final/Rapport%20Technique.pdf)
+[Rapport Client](https://github.com/thibauth01/AdminSys-Reseaux-Projet/tree/master/Rapport%20Admin/Final/Rapport%20Client.pdf)
 
-[Rapport Technique](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Technique)
+[Rapport Technique](https://github.com/thibauth01/AdminSys-Reseaux-Projet/tree/master/Rapport%20Admin/Final/Rapport%20Technique.pdf)
 
-[Sécurisation des VPS](https://github.com/thibauth01/AdminSys-Reseaux-Projet/wiki/Sécurisation-des-VPS)
+[Sécurisation des VPS](https://github.com/thibauth01/AdminSys-Reseaux-Projet/tree/master/Rapport%20Admin/Final/Rapport%20Sécurité.pdf)
