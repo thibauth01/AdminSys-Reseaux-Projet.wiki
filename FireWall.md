@@ -26,4 +26,4 @@ FireWall utilisé :  **UFW**
 
 5.Bloquer des ports 
 
-   `sudo ufw deny [n°Port]`
+      `sudo ufw deny [n°Port]`
