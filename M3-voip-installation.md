@@ -14,3 +14,9 @@ Service voip utilisé: Asterisk
 3. Lancer le serveur VOIP:
 
    `docker-compose up -d`
+
+# Utilisation
+
+Pour pouvoir utiliser vos numéros de services, on vous conseil de télécharger cette app:
+
+[Zoiper 5](https://www.zoiper.com/en/voip-softphone/download/current)
