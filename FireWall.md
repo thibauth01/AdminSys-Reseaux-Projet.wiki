@@ -8,6 +8,7 @@ FireWall utilisé :  **UFW**
 2. Autoriser les sorties et bloquer les entrees
 
    `sudo ufw default deny incoming`
+
    `sudo ufw default allow outgoing`
 
 
