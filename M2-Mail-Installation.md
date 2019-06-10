@@ -23,6 +23,8 @@ utilisateur: `nom`
 
 PassWord: `Pwd`
 
+Mode: `IMAP`
+
 Serveur entrant: `imap.wt2.ephec-ti.be`
 
 Message sortant: `smtp.wt2.ephec-ti.be`
