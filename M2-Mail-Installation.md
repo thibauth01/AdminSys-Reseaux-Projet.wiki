@@ -12,3 +12,17 @@ Service Mail utilisé: postfix + dovecot
 3. Lancer le serveur Mail:
 
    `docker-compose up -d`
+
+# Utilisation
+
+Concernant l'utilisation du mail:
+
+Adresse mail: `nom@wt2.ephec-ti.be`
+
+utilisateur: `nom`
+
+PassWord: `Pwd`
+
+Serveur entrant: `imap.wt2.ephec-ti.be`
+
+Message sortant: `smtp.wt2.ephec-ti.be`
