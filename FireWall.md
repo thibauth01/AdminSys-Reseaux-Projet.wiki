@@ -12,18 +12,18 @@ FireWall utilisé :  **UFW**
    `sudo ufw default allow outgoing`
 
 
-2. Autoriser la connexion ssh
+3. Autoriser la connexion ssh
 
    `sudo ufw allow ssh`  ou  `sudo ufw allow 22`
 
-3. Activer UFW 
+4. Activer UFW 
 
     `sudo ufw enable`
 
-4. Autoriser d'autres ports
+5. Autoriser d'autres ports
 
    `sudo ufw allow [n°Port]` 
 
-5.Bloquer des ports 
+6.Bloquer des ports 
 
       `sudo ufw deny [n°Port]`
