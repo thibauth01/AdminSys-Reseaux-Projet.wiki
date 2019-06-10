@@ -22,5 +22,7 @@ Pour pouvoir utiliser vos numéros de services, on vous conseil de télécharger
 [Zoiper 5](https://www.zoiper.com/en/voip-softphone/download/current)
 
 Domain: `sip.wt2.ephec-ti.be`
+
 Username: `num`
+
 Password:`pwd`
