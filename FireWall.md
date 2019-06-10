@@ -1,4 +1,4 @@
-FireWall utilisé :  ### UFW
+FireWall utilisé :  **UFW**
 
 ***
 1. Installer UFW
