@@ -17,4 +17,4 @@ Les fichiers de code HTML - PHP pour les sites se trouvent ci-dessous:
 ## Ajout d'un table ou d'une base de donnée:
 Le fichier de code SQL pour la base de donnée se trouve ci-dessous :
 
-* [DB]()
+* [DB](https://github.com/thibauth01/AdminSys-Reseaux-Projet/blob/master/mysql/config/DB.sql)
